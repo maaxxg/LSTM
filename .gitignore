@@ -1,3 +1,15 @@
-/data/raw
+# OS / editor junk
+.DS_Store
+desktop.ini
+Thumbs.db
 
+# Python / Jupyter
 __pycache__/
+.ipynb_checkpoints/
+
+# Zillow city file is ~95 MB: download it with `python data/download_data.py`.
+# The small FRED series in data/raw/ are tracked.
+data/raw/HOUSEPRICES.csv
+
+# Not part of this project
+USB sekvencijalni mjenjač, Marko Eror.docx
